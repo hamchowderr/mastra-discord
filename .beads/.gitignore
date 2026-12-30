@@ -89,3 +89,7 @@ cc-task-map.json
 interactions.jsonl.lock
 # Issues sync through the Dolt remote; the JSONL export is local
 issues.jsonl
+
+# Added by bd (missing required patterns)
+http_target.json
+http_local_metadata.json
